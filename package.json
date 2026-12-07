@@ -11,7 +11,6 @@
     "node": "26.x"
   },
   "dependencies": {
-    "stremio-addon-sdk": "^1.6.2",
-    "node-fetch": "^3.3.2"
+    "stremio-addon-sdk": "^1.6.2"
   }
 }

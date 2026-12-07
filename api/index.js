@@ -1,5 +1,4 @@
 import { addonBuilder, getRouter } from 'stremio-addon-sdk';
-import fetch from 'node-fetch';
 
 const builder = new addonBuilder({
     id: 'org.stremio.youtube-trailers',
@@ -60,7 +59,7 @@ builder.defineStreamHandler(async ({ type, id }) => {
 
         return { streams };
     } catch (error) {
-        console.error(error);
+        console.error('Error:', error);
         return { streams: [] };
     }
 });

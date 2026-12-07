@@ -1,18 +1,17 @@
 {
-  "name": "stremio-trailer-addon-vercel",
+  "name": "stremio-trailer-addon",
   "version": "1.0.0",
-  "description": "Stremio add-on for YouTube trailer links (Vercel serverless)",
+  "description": "Stremio addon for YouTube trailers",
   "main": "api/index.js",
+  "type": "module",
   "scripts": {
-    "dev": "vercel dev"
+    "start": "node api/index.js"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
-  "keywords": ["stremio", "addon", "trailer", "youtube", "serverless"],
-  "author": "",
-  "license": "MIT",
   "dependencies": {
-    "stremio-addon-sdk": "^1.6.9"
+    "stremio-addon-sdk": "^1.6.2",
+    "node-fetch": "^3.3.2"
   }
 }
